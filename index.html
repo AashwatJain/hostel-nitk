@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NIT Kurukshetra Hostels — Girivar Bhawan (H-7) and all 11 hostels info, fees, leave form, location & more.">
+  <title>NIT Kurukshetra Hostels | Girivar Bhawan (H-7)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="badge">H7</span>
+        NITK Hostels
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#hostels">Hostels</a></li>
+        <li><a href="#fees">Fees</a></li>
+        <li><a href="#leave">Leave</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#" class="login-btn" id="loginBtn">Login</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="hero-bg.png" alt="NIT Kurukshetra Campus">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-tag">National Institute of Technology, Kurukshetra</div>
+      <h1>Welcome to <span>Girivar Bhawan</span><br>Hostel H-7</h1>
+      <p>Your home away from home — 351 single-seater rooms across 4 blocks with modern amenities, dining, and a vibrant campus life.</p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <h3>11</h3>
+          <p>Total Hostels</p>
+        </div>
+        <div class="hero-stat">
+          <h3>3,880+</h3>
+          <p>Total Capacity</p>
+        </div>
+        <div class="hero-stat">
+          <h3>351</h3>
+          <p>H-7 Rooms</p>
+        </div>
+        <div class="hero-stat">
+          <h3>4</h3>
+          <p>H-7 Blocks</p>
+        </div>
+      </div>
+      <a href="#hostels" class="btn btn-gold">Explore Hostels ↓</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <div class="hl-icon">🏛️</div>
+            <h4>4-Storey Building</h4>
+            <p>Blocks A, B, C & D with well-ventilated single-seater rooms</p>
+          </div>
+          <div class="highlight-card">
+            <div class="hl-icon">🍽️</div>
+            <h4>Dining Hall</h4>
+            <p>Spacious mess with quality food and hygienic kitchen</p>
+          </div>
+          <div class="highlight-card">
+            <div class="hl-icon">🏸</div>
+            <h4>Sports</h4>
+            <p>Badminton court, volleyball ground & TT room</p>
+          </div>
+          <div class="highlight-card">
+            <div class="hl-icon">🔒</div>
+            <h4>Security</h4>
+            <p>24/7 CCTV surveillance with guards & night watchman</p>
+          </div>
+        </div>
+        <div class="about-text">
+          <h2>About <span>Girivar Bhawan (H-7)</span></h2>
+          <p>
+            Girivar Bhawan is one of the premier hostels at NIT Kurukshetra with 351 single-seater rooms across
+            a four-story building divided into blocks A, B, C, and D. The hostel is surrounded by beautiful green lawns
+            and equipped with modern facilities for a comfortable student life.
+          </p>
+          <p>
+            It features a big dining hall, a spacious common room with 50" LED TV, dedicated TT rooms, CCTV
+            surveillance, 4 washing machines, electric geysers on each floor, and bicycle parking sheds.
+          </p>
+          <div class="about-tags">
+            <span>🛏️ 351 Single Rooms</span>
+            <span>📹 CCTV</span>
+            <span>🧺 Washing Machines</span>
+            <span>🚿 Hot Water Geyser</span>
+            <span>🏸 Badminton Court</span>
+            <span>📺 50" LED TV</span>
+            <span>🅿️ Parking Sheds</span>
+            <span>🏐 Volleyball Ground</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- All Hostels -->
+  <section id="hostels">
+    <div class="container">
+      <h2 class="section-title">All NIT Kurukshetra Hostels</h2>
+      <p class="section-sub">Click any card to view complete details</p>
+      <div class="hostels-grid" id="hostelsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Hostel Modal -->
+  <div class="modal-overlay" id="hostelModal">
+    <div class="modal" id="modalContent"></div>
+  </div>
+
+  <!-- Fees -->
+  <section id="fees">
+    <div class="container">
+      <h2 class="section-title">Hostel Fee Structure</h2>
+      <p class="section-sub">Hostel charges per semester — Batch 2025-2029</p>
+
+      <!-- Hostel Fees -->
+      <h3 class="fee-heading">Hostel Fees (Per Semester)</h3>
+      <div class="fee-table-wrap">
+        <table class="fee-table">
+          <thead>
+            <tr>
+              <th>S.No.</th>
+              <th>Fee Component</th>
+              <th>Amount (₹)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>1</td><td>Seat Rent (Fixed)</td><td class="fee-amt">₹5,200</td></tr>
+            <tr><td>2</td><td>Watch & Ward Expenses</td><td class="fee-amt">₹5,900</td></tr>
+            <tr><td>3</td><td>Campus Amenities (Per Year)</td><td class="fee-amt">₹1,100</td></tr>
+            <tr><td>4</td><td>Medical Insurance & Health Care (Per Year)</td><td class="fee-amt">₹1,900</td></tr>
+            <tr><td>5</td><td>Institute Security (Refundable, One Time)</td><td class="fee-amt">₹7,300</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Hostel Usage Charges by Room Type -->
+      <h3 class="fee-heading">Hostel Usage Charges (Per Semester)</h3>
+      <div class="fee-table-wrap">
+        <table class="fee-table">
+          <thead>
+            <tr>
+              <th>Room Type</th>
+              <th>Charges (₹)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Triple Seater Room</td><td class="fee-amt">₹4,200</td></tr>
+            <tr><td>Double Seater Room</td><td class="fee-amt">₹7,300</td></tr>
+            <tr class="fee-total"><td>Single Seater Room</td><td class="fee-amt">₹10,500</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="fee-note">
+        <strong>📌 Note:</strong> Hostel fees are part of the overall semester fee. Mess charges are adjusted based on actual consumption. 
+        Refundable deposits returned upon vacating. Check the 
+        <a href="https://nitkkr.ac.in" target="_blank">official NIT Kurukshetra website</a> for latest details.
+      </div>
+    </div>
+  </section>
+
+  <!-- Leave Application -->
+  <section id="leave">
+    <div class="container">
+      <h2 class="section-title">Leave Application</h2>
+      <p class="section-sub">Submit your hostel leave request</p>
+
+      <div class="leave-form">
+        <form id="leaveForm">
+          <div id="formContent">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="sName">Full Name *</label>
+                <input type="text" id="sName" placeholder="Your full name" required>
+              </div>
+              <div class="form-group">
+                <label for="sRoll">Roll Number *</label>
+                <input type="text" id="sRoll" placeholder="e.g., 12115XXX" required>
+              </div>
+              <div class="form-group">
+                <label for="sHostel">Hostel *</label>
+                <select id="sHostel" required>
+                  <option value="">Select Hostel</option>
+                  <option value="H-1">H-1 Abhimanyu Bhawan</option>
+                  <option value="H-2">H-2 Bhishma Bhawan</option>
+                  <option value="H-3">H-3 Chakradhar Bhawan</option>
+                  <option value="H-4">H-4 Dronacharya Bhawan</option>
+                  <option value="H-5">H-5 Eklavya Bhawan</option>
+                  <option value="H-6">H-6 Fanibhushan Bhawan</option>
+                  <option value="H-7" selected>H-7 Girivar Bhawan</option>
+                  <option value="H-8">H-8 Harihar Bhawan</option>
+                  <option value="H-9">H-9 Indivar Bhawan</option>
+                  <option value="H-10">H-10 Visvesvaraya Bhawan</option>
+                  <option value="H-11">H-11 Vivekananda Bhawan</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="sRoom">Room Number *</label>
+                <input type="text" id="sRoom" placeholder="e.g., A-201" required>
+              </div>
+              <div class="form-group">
+                <label for="sFrom">Leave From *</label>
+                <input type="date" id="sFrom" required>
+              </div>
+              <div class="form-group">
+                <label for="sTo">Leave To *</label>
+                <input type="date" id="sTo" required>
+              </div>
+              <div class="form-group">
+                <label for="sType">Leave Type *</label>
+                <select id="sType" required>
+                  <option value="">Select Type</option>
+                  <option value="home">Going Home</option>
+                  <option value="medical">Medical Leave</option>
+                  <option value="academic">Academic Purpose</option>
+                  <option value="personal">Personal Reason</option>
+                  <option value="festival">Festival / Vacation</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="sPhone">Contact Number *</label>
+                <input type="tel" id="sPhone" placeholder="Your phone number" required>
+              </div>
+              <div class="form-group full">
+                <label for="sParent">Parent/Guardian Contact *</label>
+                <input type="tel" id="sParent" placeholder="Parent's phone number" required>
+              </div>
+              <div class="form-group full">
+                <label for="sReason">Reason for Leave *</label>
+                <textarea id="sReason" placeholder="Detailed reason for leave..." rows="3" required></textarea>
+              </div>
+              <div class="form-group full">
+                <label for="sDest">Destination Address *</label>
+                <input type="text" id="sDest" placeholder="Where are you going?" required>
+              </div>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn btn-gold">Submit Leave Application →</button>
+            </div>
+          </div>
+          <div class="form-success" id="formSuccess">
+            <div class="check">✅</div>
+            <h3>Leave Application Submitted!</h3>
+            <p>Your request has been sent. You'll get a confirmation shortly.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section id="location">
+    <div class="container">
+      <h2 class="section-title">Hostel Location</h2>
+      <p class="section-sub">Find NIT Kurukshetra on the map</p>
+
+      <div class="location-grid">
+        <div class="map-box">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3454.789!2d76.8131!3d29.9495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390e3f421d2e1b77%3A0x4d56e31312a4ae68!2sNational%20Institute%20of%20Technology%2C%20Kurukshetra!5e0!3m2!1sen!2sin!4v1713600000000!5m2!1sen!2sin" allowfullscreen loading="lazy" title="NIT Kurukshetra Map"></iframe>
+        </div>
+        <div class="loc-cards">
+          <div class="loc-card">
+            <h4>📍 Address</h4>
+            <p>National Institute of Technology, Kurukshetra<br>Thanesar, Haryana 136119, India</p>
+          </div>
+          <div class="loc-card">
+            <h4>🏠 Girivar Bhawan (H-7)</h4>
+            <p>Four-story hostel with blocks A, B, C & D, surrounded by green lawns with parking on both sides of the peripheral road.</p>
+          </div>
+          <div class="loc-card">
+            <h4>🚗 How to Reach</h4>
+            <p><strong>Air:</strong> Chandigarh Airport (~100 km)<br>
+              <strong>Train:</strong> Kurukshetra Junction (~5 km)<br>
+              <strong>Road:</strong> NH-44 (GT Road)</p>
+          </div>
+          <div class="loc-card">
+            <h4>📞 Hostel Office</h4>
+            <p><strong>Phone:</strong> 01744-233191<br>
+              <strong>Hours:</strong> 9:00 AM — 10:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Login Modal -->
+  <div class="login-modal" id="loginModal">
+    <div class="login-bg" id="loginBg"></div>
+    <div class="login-box">
+      <button class="login-x" id="loginClose">✕</button>
+      <div class="login-header">
+        <div class="login-icon">H7</div>
+        <h2>Student Login</h2>
+        <p>Sign in to access hostel portal</p>
+      </div>
+      <form class="login-form" id="loginForm">
+        <div class="form-group">
+          <label for="loginEmail">Email / Roll Number</label>
+          <input type="text" id="loginEmail" placeholder="Enter email or roll number" required>
+        </div>
+        <div class="form-group">
+          <label for="loginPwd">Password</label>
+          <div class="pwd-wrap">
+            <input type="password" id="loginPwd" placeholder="Enter password" required>
+            <button type="button" class="pwd-toggle" id="pwdToggle">👁️</button>
+          </div>
+        </div>
+        <div class="form-options">
+          <label class="remember"><input type="checkbox"> Remember me</label>
+          <a href="#" class="forgot">Forgot Password?</a>
+        </div>
+        <button type="submit" class="btn btn-gold" style="width:100%">Sign In →</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
